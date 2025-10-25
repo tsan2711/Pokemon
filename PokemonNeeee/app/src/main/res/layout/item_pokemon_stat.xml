@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="@dimen/pokemon_spacing_medium"
+    android:background="?attr/colorSurfaceVariant"
+    android:layout_margin="@dimen/pokemon_spacing_small">
+
+    <TextView
+        android:id="@+id/stat_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textAppearance="@style/TextAppearance.Pokemon.StatsLabel"
+        android:textColor="?attr/colorOnSurfaceVariant"
+        android:textSize="@dimen/pokemon_caption_text_size"
+        tools:text="HP" />
+
+    <TextView
+        android:id="@+id/stat_value"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/pokemon_spacing_small"
+        android:textAppearance="@style/TextAppearance.Pokemon.StatsValue"
+        android:textColor="@color/pokemon_fire_primary"
+        android:textSize="@dimen/pokemon_body_text_size"
+        tools:text="35" />
+
+</LinearLayout>

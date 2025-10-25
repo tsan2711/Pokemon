@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Pokemon Detail Screen Dimensions - Landscape -->
+    <dimen name="pokemon_detail_header_height">200dp</dimen>
+    <dimen name="pokemon_detail_content_padding">12dp</dimen>
+    
+    <!-- Card dimensions - smaller for landscape -->
+    <dimen name="pokemon_card_corner_radius">12dp</dimen>
+    <dimen name="pokemon_card_elevation">2dp</dimen>
+    <dimen name="pokemon_card_margin">6dp</dimen>
+    
+    <!-- Image dimensions - smaller for landscape -->
+    <dimen name="pokemon_image_size">60dp</dimen>
+    <dimen name="pokemon_image_size_large">100dp</dimen>
+    
+    <!-- Text sizes - smaller for landscape -->
+    <dimen name="pokemon_title_text_size">20sp</dimen>
+    <dimen name="pokemon_subtitle_text_size">14sp</dimen>
+    <dimen name="pokemon_body_text_size">12sp</dimen>
+    <dimen name="pokemon_caption_text_size">10sp</dimen>
+    
+    <!-- Spacing - smaller for landscape -->
+    <dimen name="pokemon_spacing_small">6dp</dimen>
+    <dimen name="pokemon_spacing_medium">12dp</dimen>
+    <dimen name="pokemon_spacing_large">18dp</dimen>
+    
+    <!-- Button dimensions - smaller for landscape -->
+    <dimen name="pokemon_button_height">40dp</dimen>
+    <dimen name="pokemon_button_corner_radius">20dp</dimen>
+</resources>

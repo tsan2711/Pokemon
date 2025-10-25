@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Basic Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Pokemon Theme Colors -->
+    <!-- Primary Colors - Pokemon Red -->
+    <color name="pokemon_red">#E53E3E</color>
+    <color name="pokemon_red_dark">#C53030</color>
+    <color name="pokemon_red_light">#FC8181</color>
+    
+    <!-- Secondary Colors - Electric Blue -->
+    <color name="pokemon_blue">#3182CE</color>
+    <color name="pokemon_blue_dark">#2C5282</color>
+    <color name="pokemon_blue_light">#63B3ED</color>
+    
+    <!-- Background Colors - Dark Theme -->
+    <color name="background_dark">#1A202C</color>
+    <color name="background_card">#2D3748</color>
+    <color name="background_elevated">#4A5568</color>
+    <color name="background_muted">#4A5568</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#F7FAFC</color>
+    <color name="text_secondary">#E2E8F0</color>
+    <color name="text_muted">#A0AEC0</color>
+    
+    <!-- Accent Colors -->
+    <color name="accent_yellow">#F6E05E</color>
+    <color name="accent_green">#68D391</color>
+    <color name="accent_purple">#B794F6</color>
+    
+    <!-- Status Colors -->
+    <color name="success">#48BB78</color>
+    <color name="warning">#ED8936</color>
+    <color name="error">#F56565</color>
+    
+    <!-- Surface Colors -->
+    <color name="surface">#2D3748</color>
+    <color name="surface_variant">#4A5568</color>
+    <color name="on_surface">#F7FAFC</color>
+    
+    <!-- Pokemon Type Colors -->
+    <!-- Fire Type -->
+    <color name="type_fire">#FF6B35</color>
+    <color name="type_fire_light">#FF8A65</color>
+    <color name="type_fire_dark">#E53E3E</color>
+    
+    <!-- Water Type -->
+    <color name="type_water">#4299E1</color>
+    <color name="type_water_light">#63B3ED</color>
+    <color name="type_water_dark">#2B6CB0</color>
+    
+    <!-- Grass Type -->
+    <color name="type_grass">#48BB78</color>
+    <color name="type_grass_light">#68D391</color>
+    <color name="type_grass_dark">#2F855A</color>
+    
+    <!-- Electric Type -->
+    <color name="type_electric">#F6E05E</color>
+    <color name="type_electric_light">#F7E98E</color>
+    <color name="type_electric_dark">#D69E2E</color>
+    
+    <!-- Psychic Type -->
+    <color name="type_psychic">#B794F6</color>
+    <color name="type_psychic_light">#C6ADFF</color>
+    <color name="type_psychic_dark">#9F7AEA</color>
+    
+    <!-- Ice Type -->
+    <color name="type_ice">#81E6D9</color>
+    <color name="type_ice_light">#A7F3D0</color>
+    <color name="type_ice_dark">#4FD1C7</color>
+    
+    <!-- Dragon Type -->
+    <color name="type_dragon">#9F7AEA</color>
+    <color name="type_dragon_light">#B794F6</color>
+    <color name="type_dragon_dark">#805AD5</color>
+    
+    <!-- Dark Type -->
+    <color name="type_dark">#4A5568</color>
+    <color name="type_dark_light">#718096</color>
+    <color name="type_dark_dark">#2D3748</color>
+    
+    <!-- Fighting Type -->
+    <color name="type_fighting">#ED8936</color>
+    <color name="type_fighting_light">#F6AD55</color>
+    <color name="type_fighting_dark">#DD6B20</color>
+    
+    <!-- Poison Type -->
+    <color name="type_poison">#9F7AEA</color>
+    <color name="type_poison_light">#B794F6</color>
+    <color name="type_poison_dark">#805AD5</color>
+    
+    <!-- Ground Type -->
+    <color name="type_ground">#D69E2E</color>
+    <color name="type_ground_light">#F6E05E</color>
+    <color name="type_ground_dark">#B7791F</color>
+    
+    <!-- Flying Type -->
+    <color name="type_flying">#90CDF4</color>
+    <color name="type_flying_light">#BEE3F8</color>
+    <color name="type_flying_dark">#63B3ED</color>
+    
+    <!-- Bug Type -->
+    <color name="type_bug">#68D391</color>
+    <color name="type_bug_light">#9AE6B4</color>
+    <color name="type_bug_dark">#48BB78</color>
+    
+    <!-- Rock Type -->
+    <color name="type_rock">#A0AEC0</color>
+    <color name="type_rock_light">#CBD5E0</color>
+    <color name="type_rock_dark">#718096</color>
+    
+    <!-- Ghost Type -->
+    <color name="type_ghost">#9F7AEA</color>
+    <color name="type_ghost_light">#B794F6</color>
+    <color name="type_ghost_dark">#805AD5</color>
+    
+    <!-- Steel Type -->
+    <color name="type_steel">#A0AEC0</color>
+    <color name="type_steel_light">#CBD5E0</color>
+    <color name="type_steel_dark">#718096</color>
+    
+    <!-- Fairy Type -->
+    <color name="type_fairy">#F687B3</color>
+    <color name="type_fairy_light">#FBB6CE</color>
+    <color name="type_fairy_dark">#ED64A6</color>
+    
+    <!-- Normal Type -->
+    <color name="type_normal">#A0AEC0</color>
+    <color name="type_normal_light">#CBD5E0</color>
+    <color name="type_normal_dark">#718096</color>
+</resources>

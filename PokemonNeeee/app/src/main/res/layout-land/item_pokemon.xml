@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/item_pokemon_card"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginVertical="@dimen/pokemon_card_margin"
+    android:layout_marginHorizontal="@dimen/pokemon_card_margin"
+    app:cardCornerRadius="@dimen/pokemon_card_corner_radius"
+    app:cardElevation="@dimen/pokemon_card_elevation"
+    app:cardBackgroundColor="?attr/colorSurface"
+    app:strokeColor="?attr/colorOutline"
+    app:strokeWidth="1dp"
+    app:rippleColor="?attr/colorPrimary"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="?attr/selectableItemBackground"
+    android:stateListAnimator="@animator/card_elevation_animator">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="@dimen/pokemon_spacing_medium">
+
+        <!-- Pokemon Image - Smaller for landscape -->
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/item_pokemon_image"
+            android:layout_width="@dimen/pokemon_image_size"
+            android:layout_height="@dimen/pokemon_image_size"
+            android:layout_marginEnd="@dimen/pokemon_spacing_medium"
+            android:scaleType="centerInside"
+            android:transitionName="@string/pokemon_image_transition"
+            app:shapeAppearanceOverlay="@style/ShapeAppearanceOverlay.Pokemon.Image"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            tools:src="@tools:sample/avatars" />
+
+        <!-- Pokemon Name -->
+        <TextView
+            android:id="@+id/item_pokemon_name"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="@dimen/pokemon_spacing_small"
+            android:textAppearance="@style/TextAppearance.Pokemon.CardTitle"
+            android:textColor="?attr/colorOnSurface"
+            android:maxLines="1"
+            android:ellipsize="end"
+            app:layout_constraintStart_toEndOf="@id/item_pokemon_image"
+            app:layout_constraintTop_toTopOf="@id/item_pokemon_image"
+            app:layout_constraintEnd_toStartOf="@id/item_pokemon_type_badge"
+            tools:text="Pikachu" />
+
+        <!-- Pokemon ID -->
+        <TextView
+            android:id="@+id/item_pokemon_id"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/pokemon_spacing_small"
+            android:textAppearance="@style/TextAppearance.Pokemon.CardSubtitle"
+            android:textColor="?attr/colorOnSurfaceVariant"
+            app:layout_constraintStart_toStartOf="@id/item_pokemon_name"
+            app:layout_constraintTop_toBottomOf="@id/item_pokemon_name"
+            tools:text="#025" />
+
+        <!-- Type Badge -->
+        <com.google.android.material.chip.Chip
+            android:id="@+id/item_pokemon_type_badge"
+            style="@style/Widget.Material3.Chip.Assist"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/pokemon_spacing_small"
+            android:textAppearance="@style/TextAppearance.Pokemon.TypeBadge"
+            android:textSize="@dimen/pokemon_caption_text_size"
+            app:chipBackgroundColor="@color/pokemon_electric_container"
+            app:chipStrokeColor="@color/pokemon_electric_primary"
+            app:chipStrokeWidth="1dp"
+            app:chipCornerRadius="12dp"
+            app:chipMinHeight="20dp"
+            app:chipStartPadding="6dp"
+            app:chipEndPadding="6dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/item_pokemon_name"
+            tools:text="Electric" />
+
+        <!-- Stats Row - Horizontal Layout for landscape -->
+        <LinearLayout
+            android:id="@+id/stats_row"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/pokemon_spacing_medium"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            app:layout_constraintStart_toStartOf="@id/item_pokemon_name"
+            app:layout_constraintTop_toBottomOf="@id/item_pokemon_id"
+            app:layout_constraintEnd_toStartOf="@id/item_pokemon_favorite">
+
+            <!-- HP Stat -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:padding="@dimen/pokemon_spacing_small">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="HP"
+                    android:textAppearance="@style/TextAppearance.Pokemon.StatsLabel"
+                    android:textColor="?attr/colorOnSurfaceVariant"
+                    android:textSize="@dimen/pokemon_caption_text_size" />
+
+                <TextView
+                    android:id="@+id/item_pokemon_hp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:textAppearance="@style/TextAppearance.Pokemon.StatsValue"
+                    android:textColor="@color/pokemon_fire_primary"
+                    android:textSize="@dimen/pokemon_caption_text_size"
+                    tools:text="35" />
+
+            </LinearLayout>
+
+            <!-- Attack Stat -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:padding="@dimen/pokemon_spacing_small">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="ATK"
+                    android:textAppearance="@style/TextAppearance.Pokemon.StatsLabel"
+                    android:textColor="?attr/colorOnSurfaceVariant"
+                    android:textSize="@dimen/pokemon_caption_text_size" />
+
+                <TextView
+                    android:id="@+id/item_pokemon_attack"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:textAppearance="@style/TextAppearance.Pokemon.StatsValue"
+                    android:textColor="@color/pokemon_fighting_primary"
+                    android:textSize="@dimen/pokemon_caption_text_size"
+                    tools:text="55" />
+
+            </LinearLayout>
+
+            <!-- Defense Stat -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:padding="@dimen/pokemon_spacing_small">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="DEF"
+                    android:textAppearance="@style/TextAppearance.Pokemon.StatsLabel"
+                    android:textColor="?attr/colorOnSurfaceVariant"
+                    android:textSize="@dimen/pokemon_caption_text_size" />
+
+                <TextView
+                    android:id="@+id/item_pokemon_defense"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:textAppearance="@style/TextAppearance.Pokemon.StatsValue"
+                    android:textColor="@color/pokemon_rock_primary"
+                    android:textSize="@dimen/pokemon_caption_text_size"
+                    tools:text="40" />
+
+            </LinearLayout>
+
+            <!-- Speed Stat -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:padding="@dimen/pokemon_spacing_small">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="SPD"
+                    android:textAppearance="@style/TextAppearance.Pokemon.StatsLabel"
+                    android:textColor="?attr/colorOnSurfaceVariant"
+                    android:textSize="@dimen/pokemon_caption_text_size" />
+
+                <TextView
+                    android:id="@+id/item_pokemon_speed"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:textAppearance="@style/TextAppearance.Pokemon.StatsValue"
+                    android:textColor="@color/pokemon_flying_primary"
+                    android:textSize="@dimen/pokemon_caption_text_size"
+                    tools:text="90" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- Favorite Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/item_pokemon_favorite"
+            style="@style/Widget.Material3.Button.IconButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/pokemon_spacing_small"
+            android:src="@drawable/ic_favorite_border"
+            app:icon="@drawable/ic_favorite_border"
+            app:iconTint="?attr/colorOnSurfaceVariant"
+            app:backgroundTint="?attr/colorSurfaceVariant"
+            app:cornerRadius="@dimen/pokemon_button_corner_radius"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/item_pokemon_type_badge" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</com.google.android.material.card.MaterialCardView>

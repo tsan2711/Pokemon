@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Shape Appearance Overlays for Pokemon Components -->
+    
+    <!-- Pokemon Image Shape -->
+    <style name="ShapeAppearanceOverlay.Pokemon.Image" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">40dp</item>
+    </style>
+    
+    <!-- Pokemon Card Shape -->
+    <style name="ShapeAppearanceOverlay.Pokemon.Card" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+    
+    <!-- Pokemon Button Shape -->
+    <style name="ShapeAppearanceOverlay.Pokemon.Button" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">24dp</item>
+    </style>
+    
+    <!-- Pokemon Chip Shape -->
+    <style name="ShapeAppearanceOverlay.Pokemon.Chip" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+    
+    <!-- Pokemon Search Bar Shape -->
+    <style name="ShapeAppearanceOverlay.Pokemon.SearchBar" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">28dp</item>
+    </style>
+    
+    <!-- Pokemon Detail Card Shape -->
+    <style name="ShapeAppearanceOverlay.Pokemon.DetailCard" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">20dp</item>
+    </style>
+    
+    <!-- Pokemon Stats Card Shape -->
+    <style name="ShapeAppearanceOverlay.Pokemon.StatsCard" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+    
+    <!-- Pokemon Type Badge Shape -->
+    <style name="ShapeAppearanceOverlay.Pokemon.TypeBadge" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">8dp</item>
+    </style>
+    
+    <!-- Pokemon Floating Action Button Shape -->
+    <style name="ShapeAppearanceOverlay.Pokemon.FAB" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">28dp</item>
+    </style>
+    
+    <!-- Pokemon Bottom Sheet Shape -->
+    <style name="ShapeAppearanceOverlay.Pokemon.BottomSheet" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopLeft">20dp</item>
+        <item name="cornerSizeTopRight">20dp</item>
+        <item name="cornerSizeBottomLeft">0dp</item>
+        <item name="cornerSizeBottomRight">0dp</item>
+    </style>
+</resources>

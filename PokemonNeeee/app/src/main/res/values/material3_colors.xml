@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material 3 Color Tokens for Pokemon App -->
+    
+    <!-- Primary Colors -->
+    <color name="md_theme_light_primary">#E53E3E</color>
+    <color name="md_theme_light_onPrimary">#FFFFFF</color>
+    <color name="md_theme_light_primaryContainer">#FFDAD6</color>
+    <color name="md_theme_light_onPrimaryContainer">#410002</color>
+    
+    <!-- Secondary Colors -->
+    <color name="md_theme_light_secondary">#3182CE</color>
+    <color name="md_theme_light_onSecondary">#FFFFFF</color>
+    <color name="md_theme_light_secondaryContainer">#D6E3FF</color>
+    <color name="md_theme_light_onSecondaryContainer">#001A41</color>
+    
+    <!-- Tertiary Colors -->
+    <color name="md_theme_light_tertiary">#F6E05E</color>
+    <color name="md_theme_light_onTertiary">#FFFFFF</color>
+    <color name="md_theme_light_tertiaryContainer">#FFF8D1</color>
+    <color name="md_theme_light_onTertiaryContainer">#2D1600</color>
+    
+    <!-- Error Colors -->
+    <color name="md_theme_light_error">#BA1A1A</color>
+    <color name="md_theme_light_errorContainer">#FFDAD6</color>
+    <color name="md_theme_light_onError">#FFFFFF</color>
+    <color name="md_theme_light_onErrorContainer">#410002</color>
+    
+    <!-- Background Colors -->
+    <color name="md_theme_light_background">#FFFBFE</color>
+    <color name="md_theme_light_onBackground">#1C1B1F</color>
+    <color name="md_theme_light_surface">#FFFBFE</color>
+    <color name="md_theme_light_onSurface">#1C1B1F</color>
+    <color name="md_theme_light_surfaceVariant">#F4DDDA</color>
+    <color name="md_theme_light_onSurfaceVariant">#524342</color>
+    
+    <!-- Outline Colors -->
+    <color name="md_theme_light_outline">#857370</color>
+    <color name="md_theme_light_inverseOnSurface">#F4EFF4</color>
+    <color name="md_theme_light_inverseSurface">#313033</color>
+    <color name="md_theme_light_inversePrimary">#FFB4AB</color>
+    
+    <!-- Dark Theme Colors -->
+    <color name="md_theme_dark_primary">#FFB4AB</color>
+    <color name="md_theme_dark_onPrimary">#690005</color>
+    <color name="md_theme_dark_primaryContainer">#93000A</color>
+    <color name="md_theme_dark_onPrimaryContainer">#FFDAD6</color>
+    
+    <color name="md_theme_dark_secondary">#AAC7FF</color>
+    <color name="md_theme_dark_onSecondary">#002F67</color>
+    <color name="md_theme_dark_secondaryContainer">#004491</color>
+    <color name="md_theme_dark_onSecondaryContainer">#D6E3FF</color>
+    
+    <color name="md_theme_dark_tertiary">#E8C547</color>
+    <color name="md_theme_dark_onTertiary">#4A2800</color>
+    <color name="md_theme_dark_tertiaryContainer">#6B3C00</color>
+    <color name="md_theme_dark_onTertiaryContainer">#FFF8D1</color>
+    
+    <color name="md_theme_dark_error">#FFB4AB</color>
+    <color name="md_theme_dark_errorContainer">#93000A</color>
+    <color name="md_theme_dark_onError">#690005</color>
+    <color name="md_theme_dark_onErrorContainer">#FFDAD6</color>
+    
+    <color name="md_theme_dark_background">#1C1B1F</color>
+    <color name="md_theme_dark_onBackground">#E6E1E5</color>
+    <color name="md_theme_dark_surface">#1C1B1F</color>
+    <color name="md_theme_dark_onSurface">#E6E1E5</color>
+    <color name="md_theme_dark_surfaceVariant">#524342</color>
+    <color name="md_theme_dark_onSurfaceVariant">#D8C2BE</color>
+    
+    <color name="md_theme_dark_outline">#A08C89</color>
+    <color name="md_theme_dark_inverseOnSurface">#1C1B1F</color>
+    <color name="md_theme_dark_inverseSurface">#E6E1E5</color>
+    <color name="md_theme_dark_inversePrimary">#E53E3E</color>
+    
+    <!-- Pokemon Type Colors (Material 3 Compatible) -->
+    <color name="pokemon_fire_primary">#FF6B35</color>
+    <color name="pokemon_fire_container">#FFE5D9</color>
+    <color name="pokemon_fire_on_container">#2D0B00</color>
+    
+    <color name="pokemon_water_primary">#4299E1</color>
+    <color name="pokemon_water_container">#D6E3FF</color>
+    <color name="pokemon_water_on_container">#001A41</color>
+    
+    <color name="pokemon_grass_primary">#48BB78</color>
+    <color name="pokemon_grass_container">#D4F4DD</color>
+    <color name="pokemon_grass_on_container">#002106</color>
+    
+    <color name="pokemon_electric_primary">#F6E05E</color>
+    <color name="pokemon_electric_container">#FFF8D1</color>
+    <color name="pokemon_electric_on_container">#2D1600</color>
+    
+    <color name="pokemon_psychic_primary">#B794F6</color>
+    <color name="pokemon_psychic_container">#F3E8FF</color>
+    <color name="pokemon_psychic_on_container">#2D0049</color>
+    
+    <color name="pokemon_ice_primary">#81E6D9</color>
+    <color name="pokemon_ice_container">#D4F4F0</color>
+    <color name="pokemon_ice_on_container">#00201C</color>
+    
+    <color name="pokemon_dragon_primary">#9F7AEA</color>
+    <color name="pokemon_dragon_container">#F3E8FF</color>
+    <color name="pokemon_dragon_on_container">#2D0049</color>
+    
+    <color name="pokemon_dark_primary">#4A5568</color>
+    <color name="pokemon_dark_container">#E2E8F0</color>
+    <color name="pokemon_dark_on_container">#1A202C</color>
+    
+    <color name="pokemon_fighting_primary">#ED8936</color>
+    <color name="pokemon_fighting_container">#FFE5D9</color>
+    <color name="pokemon_fighting_on_container">#2D0B00</color>
+    
+    <color name="pokemon_poison_primary">#9F7AEA</color>
+    <color name="pokemon_poison_container">#F3E8FF</color>
+    <color name="pokemon_poison_on_container">#2D0049</color>
+    
+    <color name="pokemon_ground_primary">#D69E2E</color>
+    <color name="pokemon_ground_container">#FFF8D1</color>
+    <color name="pokemon_ground_on_container">#2D1600</color>
+    
+    <color name="pokemon_flying_primary">#90CDF4</color>
+    <color name="pokemon_flying_container">#D6E3FF</color>
+    <color name="pokemon_flying_on_container">#001A41</color>
+    
+    <color name="pokemon_bug_primary">#68D391</color>
+    <color name="pokemon_bug_container">#D4F4DD</color>
+    <color name="pokemon_bug_on_container">#002106</color>
+    
+    <color name="pokemon_rock_primary">#A0AEC0</color>
+    <color name="pokemon_rock_container">#E2E8F0</color>
+    <color name="pokemon_rock_on_container">#1A202C</color>
+    
+    <color name="pokemon_ghost_primary">#9F7AEA</color>
+    <color name="pokemon_ghost_container">#F3E8FF</color>
+    <color name="pokemon_ghost_on_container">#2D0049</color>
+    
+    <color name="pokemon_steel_primary">#A0AEC0</color>
+    <color name="pokemon_steel_container">#E2E8F0</color>
+    <color name="pokemon_steel_on_container">#1A202C</color>
+    
+    <color name="pokemon_fairy_primary">#F687B3</color>
+    <color name="pokemon_fairy_container">#FFE5F0</color>
+    <color name="pokemon_fairy_on_container">#2D001A</color>
+    
+    <color name="pokemon_normal_primary">#A0AEC0</color>
+    <color name="pokemon_normal_container">#E2E8F0</color>
+    <color name="pokemon_normal_on_container">#1A202C</color>
+</resources>
