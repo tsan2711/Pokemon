@@ -35,8 +35,8 @@ public class ListFragment extends Fragment {
     public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
         super.onViewCreated(view, savedInstanceState);
 
-        // 1. Khởi tạo ViewModel
-        mListViewModel = new ListViewModel();
+        // 1. Khởi tạo ViewModel với ViewModelProvider để share data
+        mListViewModel = new ViewModelProvider(requireActivity()).get(ListViewModel.class);
 
         // 2. Setup RecyclerView
         setupRecyclerView();
@@ -54,14 +54,23 @@ public class ListFragment extends Fragment {
 
     private void setupRecyclerView() {
         // Tạo Adapter và truyền vào xử lý Click
-        mAdapter = new PokemonListAdapter(pokemon -> {
-            // Tạo Bundle cho navigation
-            Bundle bundle = new Bundle();
-            bundle.putInt("pokemonId", pokemon.getId());
+        mAdapter = new PokemonListAdapter(new PokemonListAdapter.OnPokemonClickListener() {
+            @Override
+            public void onPokemonClick(PokemonEntity pokemon) {
+                // Tạo Bundle cho navigation
+                Bundle bundle = new Bundle();
+                bundle.putInt("pokemonId", pokemon.getId());
+                
+                // Navigate đến DetailFragment
+                NavHostFragment.findNavController(ListFragment.this)
+                    .navigate(R.id.action_listFragment_to_detailFragment, bundle);
+            }
             
-            // Navigate đến DetailFragment
-            NavHostFragment.findNavController(ListFragment.this)
-                .navigate(R.id.action_listFragment_to_detailFragment, bundle);
+            @Override
+            public void onFavoriteClick(PokemonEntity pokemon, boolean isFavorite) {
+                // Update favorite status in ViewModel
+                mListViewModel.updateFavoriteStatus(pokemon.getId(), isFavorite);
+            }
         });
 
         binding.recyclerView.setAdapter(mAdapter);

@@ -133,4 +133,20 @@ public class PokemonRepository {
         }
         return original.substring(0, 1).toUpperCase() + original.substring(1);
     }
+    
+    /**
+     * Update favorite status for a Pokemon
+     */
+    public void updateFavoriteStatus(int id, boolean isFavorite) {
+        mExecutor.execute(() -> {
+            mPokemonDao.updateFavoriteStatus(id, isFavorite);
+        });
+    }
+    
+    /**
+     * Get all favorite Pokemon
+     */
+    public LiveData<List<PokemonEntity>> getFavoritePokemon() {
+        return mPokemonDao.getFavoritePokemon();
+    }
 }

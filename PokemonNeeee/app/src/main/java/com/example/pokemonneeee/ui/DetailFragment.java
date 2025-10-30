@@ -25,7 +25,9 @@ import android.graphics.drawable.Drawable;
 import com.example.pokemonneeee.databinding.FragmentDetailBinding;
 import com.example.pokemonneeee.R;
 import com.example.pokemonneeee.data.db.PokemonEntity;
+import com.example.pokemonneeee.ui.ListViewModel;
 import com.example.pokemonneeee.utils.PokemonTypeUtils;
+import android.content.res.ColorStateList;
 import android.content.Intent;
 import android.net.Uri;
 import android.widget.Toast;
@@ -35,8 +37,10 @@ public class DetailFragment extends Fragment {
 
     private FragmentDetailBinding binding;
     private DetailViewModel mDetailViewModel;
+    private ListViewModel mListViewModel;
     private int pokemonId;
     private PokemonStatsAdapter statsAdapter;
+    private PokemonEntity currentPokemon;
 
     @Nullable
     @Override
@@ -58,8 +62,9 @@ public class DetailFragment extends Fragment {
             System.out.println("DetailFragment Debug - No arguments, using default Pokemon ID: " + pokemonId);
         }
 
-        // 2. Khởi tạo ViewModel
+        // 2. Khởi tạo ViewModels
         mDetailViewModel = new DetailViewModel();
+        mListViewModel = new ViewModelProvider(requireActivity()).get(ListViewModel.class);
         
         // 3. Khởi tạo Stats Adapter
         statsAdapter = new PokemonStatsAdapter();
@@ -67,13 +72,29 @@ public class DetailFragment extends Fragment {
         binding.statsRecyclerView.setAdapter(statsAdapter);
 
         // 4. Lấy và "quan sát" Pokémon
-        mDetailViewModel.getPokemonById(pokemonId).observe(getViewLifecycleOwner(), pokemonEntity -> {
+ mDetailViewModel.getPokemonById(pokemonId).observe(getViewLifecycleOwner(), pokemonEntity -> {
             if (pokemonEntity != null) {
+                currentPokemon = pokemonEntity;
                 updatePokemonUI(pokemonEntity);
+                updateFavoriteButton(pokemonEntity.isFavorite());
             }
         });
 
-        // 4. Setup Buttons
+        // 5. Observe ListViewModel để sync favorite status
+        mListViewModel.getAllPokemon().observe(getViewLifecycleOwner(), pokemonList -> {
+            if (pokemonList != null && currentPokemon != null) {
+                // Find matching pokemon in the list
+                for (PokemonEntity pokemon : pokemonList) {
+                    if (pokemon.getId() == currentPokemon.getId()) {
+                        currentPokemon.setFavorite(pokemon.isFavorite());
+                        updateFavoriteButton(pokemon.isFavorite());
+                        break;
+                    }
+                }
+            }
+        });
+
+        // 6. Setup Buttons
         setupButtons();
     }
 
@@ -225,19 +246,30 @@ public class DetailFragment extends Fragment {
             sharePokemon();
         });
 
-        // Favorite button
+        // Favorite button - Toggle favorite status
         binding.favoriteButton.setOnClickListener(v -> {
-            // Tạo slide up transition cho Settings
-            Bundle bundle = new Bundle();
-            androidx.core.app.ActivityOptionsCompat options = androidx.core.app.ActivityOptionsCompat.makeCustomAnimation(
-                requireContext(),
-                R.anim.slide_up_enter,
-                R.anim.slide_down_exit
-            );
-            
-            NavHostFragment.findNavController(DetailFragment.this)
-                    .navigate(R.id.action_detailFragment_to_settingFragment, bundle);
+            if (currentPokemon != null) {
+                boolean newFavoriteStatus = !currentPokemon.isFavorite();
+                // Update in ListViewModel
+                mListViewModel.updateFavoriteStatus(currentPokemon.getId(), newFavoriteStatus);
+                // Update local pokemon
+                currentPokemon.setFavorite(newFavoriteStatus);
+                // Update button icon
+                updateFavoriteButton(newFavoriteStatus);
+            }
         });
+    }
+    
+    private void updateFavoriteButton(boolean isFavorite) {
+        if (isFavorite) {
+            binding.favoriteButton.setIcon(ContextCompat.getDrawable(requireContext(), R.drawable.ic_favorite));
+            binding.favoriteButton.setIconTint(ColorStateList.valueOf(ContextCompat.getColor(requireContext(), android.R.color.holo_red_dark)));
+            binding.favoriteButton.setText("Favorited");
+        } else {
+            binding.favoriteButton.setIcon(ContextCompat.getDrawable(requireContext(), R.drawable.ic_favorite_border));
+            binding.favoriteButton.setIconTint(ColorStateList.valueOf(ContextCompat.getColor(requireContext(), R.color.pokemon_normal_primary)));
+            binding.favoriteButton.setText("Favorite");
+        }
     }
 
     private void openDeepLink() {

@@ -3,6 +3,7 @@ package com.example.pokemonneeee.ui;
 import android.view.LayoutInflater;
 import android.view.ViewGroup;
 import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
 import androidx.recyclerview.widget.DiffUtil;
 import androidx.recyclerview.widget.ListAdapter;
 import androidx.recyclerview.widget.RecyclerView;
@@ -18,12 +19,14 @@ import com.example.pokemonneeee.databinding.ItemPokemonBinding;
 import android.content.Context;
 import android.content.res.ColorStateList;
 import androidx.core.content.ContextCompat;
+import java.util.List;
 
 public class PokemonListAdapter extends ListAdapter<PokemonEntity, PokemonListAdapter.PokemonViewHolder> {
 
     // Interface để xử lý click
     public interface OnPokemonClickListener {
         void onPokemonClick(PokemonEntity pokemon);
+        void onFavoriteClick(PokemonEntity pokemon, boolean isFavorite);
     }
     private final OnPokemonClickListener clickListener;
 
@@ -48,19 +51,32 @@ public class PokemonListAdapter extends ListAdapter<PokemonEntity, PokemonListAd
         PokemonEntity current = getItem(position);
         holder.bind(current, clickListener);
         
-        // Animate card entry với staggered delay
-        holder.itemView.setAlpha(0f);
-        holder.itemView.setScaleX(0.8f);
-        holder.itemView.setScaleY(0.8f);
-        
-        holder.itemView.animate()
-            .alpha(1f)
-            .scaleX(1f)
-            .scaleY(1f)
-            .setDuration(300)
-            .setStartDelay(position * 50) // Staggered animation
-            .setInterpolator(new android.view.animation.OvershootInterpolator(1.2f))
-            .start();
+        // Animate card entry với staggered delay (chỉ khi mới load lần đầu)
+        if (holder.itemView.getAlpha() == 0f || holder.itemView.getScaleX() == 0.8f) {
+            holder.itemView.animate()
+                .alpha(1f)
+                .scaleX(1f)
+                .scaleY(1f)
+                .setDuration(300)
+                .setStartDelay(position * 50)
+                .setInterpolator(new android.view.animation.OvershootInterpolator(1.2f))
+                .start();
+        }
+    }
+    
+    @Override
+    public void onBindViewHolder(@NonNull PokemonViewHolder holder, int position, @NonNull List<Object> payloads) {
+        if (payloads.isEmpty()) {
+            super.onBindViewHolder(holder, position, payloads);
+        } else {
+            // Chỉ update favorite button nếu có payload "favorite_changed"
+            for (Object payload : payloads) {
+                if ("favorite_changed".equals(payload)) {
+                    PokemonEntity current = getItem(position);
+                    holder.updateFavoriteIcon(current.isFavorite());
+                }
+            }
+        }
     }
 
     // ViewHolder
@@ -94,6 +110,32 @@ public class PokemonListAdapter extends ListAdapter<PokemonEntity, PokemonListAd
             
             // Set type-specific colors và styling
             setTypeSpecificStyling(binding, pokemonType);
+            
+            // Set favorite icon based on status
+            if (pokemon.isFavorite()) {
+                binding.itemPokemonFavorite.setIcon(ContextCompat.getDrawable(itemView.getContext(), R.drawable.ic_favorite));
+                binding.itemPokemonFavorite.setIconTint(ColorStateList.valueOf(ContextCompat.getColor(itemView.getContext(), android.R.color.holo_red_dark)));
+            } else {
+                binding.itemPokemonFavorite.setIcon(ContextCompat.getDrawable(itemView.getContext(), R.drawable.ic_favorite_border));
+                binding.itemPokemonFavorite.setIconTint(ColorStateList.valueOf(ContextCompat.getColor(itemView.getContext(), R.color.pokemon_normal_primary)));
+            }
+            
+            // Set favorite button click listener
+            binding.itemPokemonFavorite.setOnClickListener(v -> {
+                // Toggle favorite status
+                boolean newFavoriteStatus = !pokemon.isFavorite();
+                // Update trực tiếp trước để thấy ngay
+                pokemon.setFavorite(newFavoriteStatus);
+                updateFavoriteIcon(newFavoriteStatus);
+                // Sau đó mới gọi callback để update ViewModel
+                listener.onFavoriteClick(pokemon, newFavoriteStatus);
+            });
+            
+            // Prevent card click when clicking favorite button
+            binding.itemPokemonFavorite.setOnTouchListener((v, event) -> {
+                v.getParent().requestDisallowInterceptTouchEvent(true);
+                return false;
+            });
 
             // Set click listener với advanced animations
             itemView.setOnClickListener(v -> {
@@ -214,6 +256,16 @@ public class PokemonListAdapter extends ListAdapter<PokemonEntity, PokemonListAd
                     break;
             }
         }
+        
+        public void updateFavoriteIcon(boolean isFavorite) {
+            if (isFavorite) {
+                binding.itemPokemonFavorite.setIcon(ContextCompat.getDrawable(itemView.getContext(), R.drawable.ic_favorite));
+                binding.itemPokemonFavorite.setIconTint(ColorStateList.valueOf(ContextCompat.getColor(itemView.getContext(), android.R.color.holo_red_dark)));
+            } else {
+                binding.itemPokemonFavorite.setIcon(ContextCompat.getDrawable(itemView.getContext(), R.drawable.ic_favorite_border));
+                binding.itemPokemonFavorite.setIconTint(ColorStateList.valueOf(ContextCompat.getColor(itemView.getContext(), R.color.pokemon_normal_primary)));
+            }
+        }
     }
 
     // DiffUtil giúp RecyclerView biết item nào thay đổi, thêm, xóa
@@ -227,8 +279,19 @@ public class PokemonListAdapter extends ListAdapter<PokemonEntity, PokemonListAd
 
         @Override
         public boolean areContentsTheSame(@NonNull PokemonEntity oldItem, @NonNull PokemonEntity newItem) {
+            // Chỉ so sánh các field quan trọng, không bao gồm favorite trong này
             return oldItem.getName().equals(newItem.getName()) &&
                    oldItem.getImageUrl().equals(newItem.getImageUrl());
+        }
+        
+        @Nullable
+        @Override
+        public Object getChangePayload(@NonNull PokemonEntity oldItem, @NonNull PokemonEntity newItem) {
+            // Nếu chỉ có favorite thay đổi, trả về payload để chỉ update favorite button
+            if (oldItem.isFavorite() != newItem.isFavorite()) {
+                return "favorite_changed";
+            }
+            return null;
         }
     };
 }

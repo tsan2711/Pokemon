@@ -13,11 +13,10 @@ import com.example.pokemonneeee.data.db.PokemonEntity;
 public class ListViewModel extends ViewModel {
     private PokemonRepository mRepository;
     private final MutableLiveData<List<PokemonEntity>> mAllPokemon;
+    private boolean dataInitialized = false;
 
     public ListViewModel() {
         mAllPokemon = new MutableLiveData<>();
-        // Tạo dữ liệu mẫu để test
-        createSampleData();
     }
 
     public LiveData<List<PokemonEntity>> getAllPokemon() {
@@ -26,8 +25,28 @@ public class ListViewModel extends ViewModel {
 
     // Gọi hàm này từ UI để yêu cầu API làm mới dữ liệu
     public void refreshPokemonList() {
-        // Tạo lại dữ liệu mẫu khi refresh
-        createSampleData();
+        // Chỉ tạo dữ liệu mẫu lần đầu, không reset mỗi lần Fragment onCreate
+        if (!dataInitialized) {
+            createSampleData();
+            dataInitialized = true;
+        }
+    }
+    
+    public void updateFavoriteStatus(int id, boolean isFavorite) {
+        List<PokemonEntity> current = mAllPokemon.getValue();
+        if (current != null) {
+            // Update trực tiếp object hiện tại (đã được update trong adapter)
+            for (PokemonEntity pokemon : current) {
+                if (pokemon.getId() == id) {
+                    pokemon.setFavorite(isFavorite);
+                    break;
+                }
+            }
+            // Tạo list mới với các object giống nhau để trigger LiveData update
+            List<PokemonEntity> updatedList = new ArrayList<>(current);
+            // Set lại value để trigger observer và DiffUtil payload
+            mAllPokemon.setValue(updatedList);
+        }
     }
 
     private void createSampleData() {

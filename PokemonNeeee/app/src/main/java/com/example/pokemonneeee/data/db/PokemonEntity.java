@@ -18,6 +18,7 @@ public class PokemonEntity {
     private int attack;
     private int defense;
     private int speed;
+    private boolean isFavorite;
 
     // Constructor (ignored by Room)
     @Ignore
@@ -25,6 +26,7 @@ public class PokemonEntity {
         this.id = id;
         this.name = name;
         this.imageUrl = imageUrl;
+        this.isFavorite = false;
     }
 
     // Constructor with all fields
@@ -39,6 +41,7 @@ public class PokemonEntity {
         this.attack = attack;
         this.defense = defense;
         this.speed = speed;
+        this.isFavorite = false;
     }
 
     // Getters
@@ -81,6 +84,10 @@ public class PokemonEntity {
     public int getSpeed() { 
         return speed; 
     }
+    
+    public boolean isFavorite() { 
+        return isFavorite; 
+    }
 
     // Setters
     public void setId(int id) {
@@ -121,5 +128,9 @@ public class PokemonEntity {
     
     public void setSpeed(int speed) {
         this.speed = speed;
+    }
+    
+    public void setFavorite(boolean favorite) {
+        this.isFavorite = favorite;
     }
 }

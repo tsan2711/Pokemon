@@ -96,11 +96,13 @@
             android:layout_height="48dp"
             android:layout_marginStart="8dp"
             android:layout_gravity="center_vertical"
-            android:src="@drawable/ic_favorite_border"
+            android:clickable="true"
+            android:focusable="true"
             app:icon="@drawable/ic_favorite_border"
             app:iconTint="?attr/colorOnSurfaceVariant"
             app:backgroundTint="?attr/colorSurfaceVariant"
-            app:cornerRadius="24dp" />
+            app:cornerRadius="24dp"
+            app:iconSize="24dp" />
 
     </LinearLayout>
 

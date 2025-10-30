@@ -29,4 +29,12 @@ public interface PokemonDao {
     // Thêm method để xóa tất cả Pokemon
     @Query("DELETE FROM pokemon_table")
     void deleteAll();
+    
+    // Update favorite status
+    @Query("UPDATE pokemon_table SET isFavorite = :isFavorite WHERE id = :id")
+    void updateFavoriteStatus(int id, boolean isFavorite);
+    
+    // Get all favorite Pokemon
+    @Query("SELECT * FROM pokemon_table WHERE isFavorite = 1")
+    LiveData<List<PokemonEntity>> getFavoritePokemon();
 }

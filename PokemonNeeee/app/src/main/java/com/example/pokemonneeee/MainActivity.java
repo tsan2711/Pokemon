@@ -14,6 +14,7 @@ import androidx.navigation.ui.AppBarConfiguration;
 import androidx.navigation.ui.NavigationUI;
 import androidx.navigation.fragment.NavHostFragment;
 import androidx.navigation.NavOptions;
+import com.google.android.material.bottomnavigation.BottomNavigationView;
 
 public class MainActivity extends AppCompatActivity {
 
@@ -58,12 +59,19 @@ public class MainActivity extends AppCompatActivity {
                 // Setup AppBarConfiguration cho Navigation UI
                 AppBarConfiguration appBarConfiguration = new AppBarConfiguration.Builder(
                     R.id.listFragment,
+                    R.id.favouritesFragment,
                     R.id.detailFragment,
                     R.id.settingFragment
                 ).build();
                 
                 // Setup ActionBar với Navigation Component
                 NavigationUI.setupActionBarWithNavController(this, navController, appBarConfiguration);
+            }
+            
+            // Setup Bottom Navigation
+            BottomNavigationView bottomNavigation = findViewById(R.id.bottom_navigation);
+            if (bottomNavigation != null) {
+                NavigationUI.setupWithNavController(bottomNavigation, navController);
             }
         }
     }
