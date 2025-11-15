@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokemon List - Deeplink Test</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            color: white;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .subtitle {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+
+        .legendary-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
+            color: #333;
+            padding: 4px 12px;
+            border-radius: 12px;
+            font-size: 0.75em;
+            font-weight: bold;
+            margin-left: 8px;
+            text-shadow: none;
+        }
+
+        .search-bar {
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        #searchInput {
+            padding: 12px 20px;
+            font-size: 16px;
+            border: none;
+            border-radius: 25px;
+            width: 100%;
+            max-width: 400px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        #searchInput:focus {
+            outline: none;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+        }
+
+        .loading {
+            text-align: center;
+            color: white;
+            font-size: 1.2em;
+            padding: 40px;
+        }
+
+        .spinner {
+            border: 4px solid rgba(255,255,255,0.3);
+            border-top: 4px solid white;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+            margin: 20px auto;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .error {
+            background: #ff6b6b;
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .pokemon-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .pokemon-card {
+            background: white;
+            border-radius: 15px;
+            padding: 15px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .pokemon-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #667eea, #764ba2);
+        }
+
+        .pokemon-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+        }
+
+        .pokemon-card:active {
+            transform: translateY(-2px);
+        }
+
+        .pokemon-image {
+            width: 120px;
+            height: 120px;
+            object-fit: contain;
+            margin: 10px auto;
+            display: block;
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 10px;
+        }
+
+        .pokemon-name {
+            font-size: 1.1em;
+            font-weight: bold;
+            color: #333;
+            margin: 10px 0 5px;
+            text-transform: capitalize;
+        }
+
+        .pokemon-id {
+            color: #666;
+            font-size: 0.9em;
+            margin-bottom: 10px;
+        }
+
+        .deeplink-badge {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 5px 10px;
+            border-radius: 15px;
+            font-size: 0.8em;
+            display: inline-block;
+            margin-top: 5px;
+        }
+
+        .stats {
+            text-align: center;
+            color: white;
+            margin-top: 20px;
+            padding: 15px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 10px;
+        }
+
+        .no-results {
+            text-align: center;
+            color: white;
+            padding: 40px;
+            font-size: 1.2em;
+        }
+
+        @media (max-width: 768px) {
+            .pokemon-grid {
+                grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+                gap: 15px;
+            }
+
+            h1 {
+                font-size: 2em;
+            }
+
+            .pokemon-image {
+                width: 100px;
+                height: 100px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>⚡ Pokemon List <span class="legendary-badge">LEGENDARY</span></h1>
+            <p class="subtitle">Click on any Pokemon to open in app via Deeplink</p>
+        </header>
+
+        <div class="search-bar">
+            <input 
+                type="text" 
+                id="searchInput" 
+                placeholder="🔍 Search Pokemon by name..."
+                autocomplete="off"
+            >
+        </div>
+
+        <div id="loading" class="loading">
+            <div class="spinner"></div>
+            <p>Loading Pokemon...</p>
+        </div>
+
+        <div id="error" class="error" style="display: none;"></div>
+
+        <div id="pokemonGrid" class="pokemon-grid" style="display: none;"></div>
+
+        <div id="stats" class="stats" style="display: none;"></div>
+    </div>
+
+    <script>
+        const API_BASE_URL = 'https://pokeapi.co/api/v2';
+        // Pokemon IDs hiển thị trong app (40 Legendary & Mythical Pokemon)
+        const POKEMON_IDS = [
+            144, 145, 146, 150, 151,  // Gen I
+            243, 244, 245, 249, 250, 251,  // Gen II
+            377, 378, 379, 380, 381, 382, 383, 384, 385, 386,  // Gen III
+            480, 481, 482, 483, 484, 485, 486, 487, 488, 489, 490, 491, 492, 493, 494,  // Gen IV
+            638, 639, 640, 641, 642, 643, 644, 645  // Gen V
+        ];
+        let allPokemon = [];
+        let filteredPokemon = [];
+
+        // Get Pokemon image URL
+        function getPokemonImageUrl(id) {
+            return `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/${id}.png`;
+        }
+
+        // Format Pokemon name (capitalize first letter)
+        function formatPokemonName(name) {
+            return name.charAt(0).toUpperCase() + name.slice(1);
+        }
+
+        // Format Pokemon ID (with leading zeros)
+        function formatPokemonId(id) {
+            return `#${String(id).padStart(3, '0')}`;
+        }
+
+        // Create deeplink URL
+        function createDeeplink(id) {
+            return `pokemonapp://pokemon/pokemon/${id}`;
+        }
+
+        // Open deeplink
+        function openDeeplink(id) {
+            const deeplink = createDeeplink(id);
+            console.log('Opening deeplink:', deeplink);
+            
+            // Try to open deeplink
+            window.location.href = deeplink;
+            
+            // Fallback: Show message if app doesn't open
+            setTimeout(() => {
+                const pokemon = allPokemon.find(p => p.id === id);
+                if (pokemon) {
+                    alert(`Deeplink: ${deeplink}\n\nIf the app didn't open, make sure:\n1. The app is installed\n2. You're testing on Android device`);
+                }
+            }, 1000);
+        }
+
+        // Create Pokemon card HTML
+        function createPokemonCard(pokemon) {
+            return `
+                <div class="pokemon-card" onclick="openDeeplink(${pokemon.id})">
+                    <img 
+                        src="${pokemon.imageUrl}" 
+                        alt="${pokemon.name}"
+                        class="pokemon-image"
+                        onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'120\' height=\'120\'%3E%3Crect fill=\'%23f0f0f0\' width=\'120\' height=\'120\'/%3E%3Ctext x=\'50%25\' y=\'50%25\' text-anchor=\'middle\' dy=\'.3em\' fill=\'%23999\'%3E?%3C/text%3E%3C/svg%3E'"
+                    >
+                    <div class="pokemon-name">${pokemon.name}</div>
+                    <div class="pokemon-id">${pokemon.idFormatted}</div>
+                    <div class="deeplink-badge">Tap to Open</div>
+                </div>
+            `;
+        }
+
+        // Render Pokemon grid
+        function renderPokemonGrid(pokemonList) {
+            const grid = document.getElementById('pokemonGrid');
+            const stats = document.getElementById('stats');
+            
+            if (pokemonList.length === 0) {
+                grid.innerHTML = '<div class="no-results">No Pokemon found matching your search.</div>';
+                grid.style.display = 'block';
+                stats.style.display = 'none';
+                return;
+            }
+
+            grid.innerHTML = pokemonList.map(createPokemonCard).join('');
+            grid.style.display = 'grid';
+            
+            stats.innerHTML = `
+                <strong>Showing ${pokemonList.length} of ${allPokemon.length} Pokemon</strong>
+            `;
+            stats.style.display = 'block';
+        }
+
+        // Search functionality
+        function handleSearch() {
+            const searchTerm = document.getElementById('searchInput').value.toLowerCase().trim();
+            
+            if (searchTerm === '') {
+                filteredPokemon = [...allPokemon];
+            } else {
+                filteredPokemon = allPokemon.filter(pokemon => 
+                    pokemon.name.toLowerCase().includes(searchTerm) ||
+                    pokemon.id.toString().includes(searchTerm)
+                );
+            }
+            
+            renderPokemonGrid(filteredPokemon);
+        }
+
+        // Fetch Pokemon details by ID
+        async function fetchPokemonById(id) {
+            try {
+                const response = await fetch(`${API_BASE_URL}/pokemon/${id}`);
+                if (!response.ok) {
+                    throw new Error(`HTTP error! status: ${response.status}`);
+                }
+                const data = await response.json();
+                return {
+                    id: data.id,
+                    name: formatPokemonName(data.name),
+                    imageUrl: getPokemonImageUrl(data.id),
+                    idFormatted: formatPokemonId(data.id),
+                    originalName: data.name
+                };
+            } catch (err) {
+                console.error(`Error fetching Pokemon ${id}:`, err);
+                return null;
+            }
+        }
+
+        // Fetch Pokemon list from API (only Pokemon IDs in app)
+        async function fetchPokemonList() {
+            try {
+                const loading = document.getElementById('loading');
+                const error = document.getElementById('error');
+                error.style.display = 'none';
+
+                // Fetch all Pokemon in parallel
+                const pokemonPromises = POKEMON_IDS.map(id => fetchPokemonById(id));
+                const pokemonResults = await Promise.all(pokemonPromises);
+                
+                // Filter out null results (failed fetches)
+                allPokemon = pokemonResults.filter(pokemon => pokemon !== null);
+
+                // Sort by ID
+                allPokemon.sort((a, b) => a.id - b.id);
+
+                filteredPokemon = [...allPokemon];
+                
+                loading.style.display = 'none';
+                renderPokemonGrid(filteredPokemon);
+
+            } catch (err) {
+                console.error('Error fetching Pokemon:', err);
+                document.getElementById('loading').style.display = 'none';
+                const error = document.getElementById('error');
+                error.textContent = `Error loading Pokemon: ${err.message}. Please check your internet connection and try again.`;
+                error.style.display = 'block';
+            }
+        }
+
+        // Initialize
+        document.addEventListener('DOMContentLoaded', () => {
+            // Setup search
+            document.getElementById('searchInput').addEventListener('input', handleSearch);
+            
+            // Fetch Pokemon list
+            fetchPokemonList();
+        });
+    </script>
+</body>
+</html>
+

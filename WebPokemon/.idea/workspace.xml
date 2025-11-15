@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="NONE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="edd0d7f4-6fe7-4627-b136-dd59c8777235" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/.idea/AndroidProjectSystem.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/.idea/appInsightsSettings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/.idea/compiler.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/.idea/deploymentTargetSelector.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/.idea/deviceManager.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/.idea/gradle.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/.idea/migrations.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/.idea/runConfigurations.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/.vscode/settings.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/MATERIAL_3_UPGRADE.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/build.gradle.kts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/proguard-rules.pro" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/androidTest/java/com/example/pokemonneeee/ExampleInstrumentedTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/AndroidManifest.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/java/com/example/pokemonneeee/MainActivity.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/java/com/example/pokemonneeee/data/PokemonRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/java/com/example/pokemonneeee/data/api/ApiService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/java/com/example/pokemonneeee/data/api/PokemonListResponse.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/java/com/example/pokemonneeee/data/api/PokemonResult.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/java/com/example/pokemonneeee/data/api/RetrofitInstance.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/java/com/example/pokemonneeee/data/db/AppDatabase.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/java/com/example/pokemonneeee/data/db/PokemonDao.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/java/com/example/pokemonneeee/data/db/PokemonEntity.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/java/com/example/pokemonneeee/ui/DetailFragment.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/java/com/example/pokemonneeee/ui/DetailViewModel.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/java/com/example/pokemonneeee/ui/FavouritesFragment.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/java/com/example/pokemonneeee/ui/ListFragment.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/java/com/example/pokemonneeee/ui/ListViewModel.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/java/com/example/pokemonneeee/ui/PokemonListAdapter.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/java/com/example/pokemonneeee/ui/PokemonStatsAdapter.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/java/com/example/pokemonneeee/ui/SettingFragment.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/java/com/example/pokemonneeee/utils/PokemonTypeUtils.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/java/com/example/pokemonneeee/utils/PokemonZoomTransformation.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/anim/card_bounce_back.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/anim/card_enter_advanced.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/anim/card_press.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/anim/card_press_advanced.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/anim/card_release.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/anim/card_release_advanced.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/anim/hero_content_enter.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/anim/hero_content_enter_advanced.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/anim/slide_down_exit.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/anim/slide_down_fade_out.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/anim/slide_in_right.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/anim/slide_out_left.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/anim/slide_up_enter.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/anim/slide_up_fade_in.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/animator/card_elevation_animator.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/drawable/button_pokemon_background.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/drawable/ic_arrow_back.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/drawable/ic_arrow_forward.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/drawable/ic_favorite.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/drawable/ic_favorite_border.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/drawable/ic_filter.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/drawable/ic_launcher_background.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/drawable/ic_launcher_foreground.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/drawable/ic_list.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/drawable/ic_menu.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/drawable/ic_pokemon_empty.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/drawable/ic_pokemon_error.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/drawable/ic_pokemon_placeholder.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/drawable/ic_refresh.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/drawable/ic_search.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/drawable/ic_settings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/drawable/ic_share.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/drawable/ic_type_bug.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/drawable/ic_type_dark.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/drawable/ic_type_dragon.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/drawable/ic_type_electric.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/drawable/ic_type_fairy.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/drawable/ic_type_fighting.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/drawable/ic_type_fire.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/drawable/ic_type_flying.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/drawable/ic_type_ghost.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/drawable/ic_type_grass.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/drawable/ic_type_ground.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/drawable/ic_type_ice.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/drawable/ic_type_normal.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/drawable/ic_type_poison.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/drawable/ic_type_psychic.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/drawable/ic_type_rock.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/drawable/ic_type_steel.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/drawable/ic_type_water.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/drawable/ic_visibility.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/drawable/icon_button_background.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/drawable/pokemon_card_ripple.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/drawable/pokemon_card_with_shadow.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/drawable/pokemon_hero_background.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/drawable/pokemon_image_background.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/drawable/pokemon_image_circular.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/drawable/pokemon_image_shine.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/drawable/pokemon_info_chip.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/drawable/type_badge_background.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/drawable/type_icon_background.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/layout-land/activity_main.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/layout-land/fragment_detail.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/layout-land/item_pokemon.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/layout/activity_main.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/layout/fragment_detail.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/layout/fragment_favourites.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/layout/fragment_list.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/layout/fragment_setting.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/layout/item_pokemon.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/layout/item_pokemon_stat.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/layout/item_pokemon_stat_small.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/menu/bottom_navigation_menu.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/menu/main_menu.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/mipmap-hdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/mipmap-hdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/mipmap-mdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/mipmap-mdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/mipmap-xhdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/mipmap-xhdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/mipmap-xxhdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/mipmap-xxhdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/navigation/nav_graph.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/values-land/dimens.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/values-night/themes.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/values/colors.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/values/dimens.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/values/material3_colors.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/values/material3_typography.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/values/shape_appearance_overlay.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/values/strings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/values/styles.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/values/themes.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/xml/backup_rules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/main/res/xml/data_extraction_rules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/app/src/test/java/com/example/pokemonneeee/ExampleUnitTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/build.gradle.kts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/gradle.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/gradle/libs.versions.toml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/gradle/wrapper/gradle-wrapper.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/gradle/wrapper/gradle-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/gradlew" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/gradlew.bat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/settings.gradle.kts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/test_app.sh" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PokemonNeeee/test_deep_link.sh" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ViewPokemon/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ViewPokemon/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ViewPokemon/.idea/AndroidProjectSystem.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ViewPokemon/.idea/compiler.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ViewPokemon/.idea/deploymentTargetSelector.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ViewPokemon/.idea/deviceManager.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ViewPokemon/.idea/gradle.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ViewPokemon/.idea/migrations.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ViewPokemon/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ViewPokemon/.idea/runConfigurations.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ViewPokemon/app/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ViewPokemon/app/build.gradle.kts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ViewPokemon/app/proguard-rules.pro" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ViewPokemon/app/src/androidTest/java/com/example/viewpokemon/ExampleInstrumentedTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ViewPokemon/app/src/main/AndroidManifest.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ViewPokemon/app/src/main/java/com/example/viewpokemon/MainActivity.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ViewPokemon/app/src/main/java/com/example/viewpokemon/Pokemon.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ViewPokemon/app/src/main/java/com/example/viewpokemon/PokemonAdapter.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ViewPokemon/app/src/main/java/com/example/viewpokemon/PokemonApiService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ViewPokemon/app/src/main/res/drawable/ic_launcher_background.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ViewPokemon/app/src/main/res/drawable/ic_launcher_foreground.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ViewPokemon/app/src/main/res/layout/activity_main.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ViewPokemon/app/src/main/res/layout/item_pokemon.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ViewPokemon/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ViewPokemon/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ViewPokemon/app/src/main/res/mipmap-hdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ViewPokemon/app/src/main/res/mipmap-hdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ViewPokemon/app/src/main/res/mipmap-mdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ViewPokemon/app/src/main/res/mipmap-mdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ViewPokemon/app/src/main/res/mipmap-xhdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ViewPokemon/app/src/main/res/mipmap-xhdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ViewPokemon/app/src/main/res/mipmap-xxhdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ViewPokemon/app/src/main/res/mipmap-xxhdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ViewPokemon/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ViewPokemon/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ViewPokemon/app/src/main/res/values-night/themes.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ViewPokemon/app/src/main/res/values/colors.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ViewPokemon/app/src/main/res/values/strings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ViewPokemon/app/src/main/res/values/themes.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ViewPokemon/app/src/main/res/xml/backup_rules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ViewPokemon/app/src/main/res/xml/data_extraction_rules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ViewPokemon/app/src/test/java/com/example/viewpokemon/ExampleUnitTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ViewPokemon/build.gradle.kts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ViewPokemon/gradle.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ViewPokemon/gradle/libs.versions.toml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ViewPokemon/gradle/wrapper/gradle-wrapper.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ViewPokemon/gradle/wrapper/gradle-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ViewPokemon/gradlew" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ViewPokemon/gradlew.bat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ViewPokemon/settings.gradle.kts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ViewPokemon/test_deep_link.sh" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 6
+}]]></component>
+  <component name="ProjectId" id="35UyinE5GH9xxDQpwxCezthWukl" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "SHELLCHECK.PATH": "/Users/tsangcuteso1/Library/Application Support/Google/AndroidStudio2025.2.1/plugins/Shell Script/shellcheck",
+    "cf.first.check.clang-format": "false",
+    "cidr.known.project.marker": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/Users/tsangcuteso1/Documents/GitHub/CKSOA/My project/Pokemon/WebPokemon"
+  }
+}]]></component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="edd0d7f4-6fe7-4627-b136-dd59c8777235" name="Changes" comment="" />
+      <created>1763179076225</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1763179076225</updated>
+    </task>
+    <servers />
+  </component>
+</project>
